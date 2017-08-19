@@ -6,9 +6,9 @@
 ```shell
 $ source venv/bin/activate
 ```
-Windows:
+**Windows**:
 ```shell
-venv\Scripts\activate
+venv\Scripts\activate.bat
 ```
 
 ### Clone Project
