@@ -1,13 +1,13 @@
 ## Requirements
 * [Create-App](https://github.com/kritsana-chaikaew/human-for-hire/wiki/Create-App)
 
-### Setup Heroku
+### Login Heroku
 ```shell
 (venv) $ heroku login
 (venv) $ heroku apps:create humanforhire --buildpack heroku/python
+```
 
-
-edit Procfile
+### Edit Procfile
 **Linux**: (Procfile)
 ```text
 web: gunicorn humanforhire.wsgi --log-file -
