@@ -4,22 +4,22 @@
 * python
 * virtualenv
 
-### Clone Project
-```shell
-$ git clone https://github.com/kritsana-chaikaew/human-for-hire.git
-$ cd human-for-hire/
-```
-
-### Checkout New Branch
-```shell
-$ git checkout -b setup-heroku
-```
-
 ### Setup Virtual Environment
 ```shell
 $ virtualenv venv
 $ source venv/bin/activate
 (venv) $
+```
+
+### Clone Project
+```shell
+(venv) $ git clone https://github.com/kritsana-chaikaew/human-for-hire.git
+(venv) $ cd human-for-hire/
+```
+
+### Checkout New Branch
+```shell
+(venv) $ git checkout -b setup-heroku
 ```
 
 ### Install Requirements Packages
