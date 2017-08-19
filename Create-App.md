@@ -1,14 +1,14 @@
-### Tools
-* git
-* heroku CLI
-* python
-* virtualenv
+### Requirements
+* [Setup-Environment](https://github.com/kritsana-chaikaew/human-for-hire/wiki/Setup-Environment)
 
-### Setup Virtual Environment
+### Activate Virtual Environment
+**Linux**:
 ```shell
-$ virtualenv venv
 $ source venv/bin/activate
-(venv) $
+```
+Windows:
+```shell
+venv\Scripts\activate
 ```
 
 ### Clone Project
@@ -23,9 +23,8 @@ $ source venv/bin/activate
 ```
 
 ### Install Requirements Packages
-```shell
-(venv) $ vi requirements.txt
-```
+
+requirements.txt
 ```text
 dj-database-url==0.4.2
 Django==1.11.4
@@ -43,7 +42,7 @@ whitenoise==3.3.0
 (venv) $ vi humanforhire/settings.py
 ```
 ```python
-# Application definition
+# Application Definition
 
 INSTALLED_APPS = [
     'django.contrib.admin',
@@ -55,9 +54,8 @@ INSTALLED_APPS = [
     'hello',
 ]
 ```
-```shell
-(venv) $ vi humanforhire/urls.py
-```
+
+edit humanforhire/urls.py
 ```python
 from django.conf.urls import url, include
 from django.contrib import admin
@@ -68,9 +66,8 @@ urlpatterns = [
     url(r'', include('hello.urls')),
 ]
 ```
-```shell
-(venv) $ vi hello/urls.py
-```
+
+edit hello/urls.py
 ```python
 from django.conf.urls import url
 from . import views
@@ -80,9 +77,8 @@ urlpatterns = [
     url(r'', views.hello),
 ]
 ```
-```shell
-(venv) $ vi hello/views.py
-```
+
+edit hello/views.py
 ```python
 # -*- coding: utf-8 -*-
 from __future__ import unicode_literals
@@ -95,8 +91,8 @@ def hello(request):
 ```
 ```shell
 (venv) $ mkdir -p hello/templates
-(venv) $ vi hello/templates/hello.html
-```
+
+edit hello/templates/hello.html
 ```html
 <h1>Hello</h1>
 ```
@@ -105,37 +101,4 @@ def hello(request):
 ```shell
 (venv) $ python manage.py migrate
 (venv) $ python manage.py runserver
-```
-
-### Setup Heroku
-```shell
-(venv) $ heroku login
-(venv) $ heroku apps:create humanforhire --buildpack heroku/python
-(venv) $ vi Procfile
-```
-```text
-web: gunicorn humanforhire.wsgi --log-file -
-```
-
-### Config setting.py
-view git diff
-
-```shell
-(venv) $ mkdir -p humanforhire/static
-(venv) $ touch humanforhire/static/human.txt
-```
-
-### Test Locally
-```shell
-(venv) $ heroku local
-```
-
-### Deploy
-```shell
-(venv) $ git push heroku setup-heroku:master
-```
-
-### Test Remotely 
-```shell
-(venv) $ heroku open
 ```
