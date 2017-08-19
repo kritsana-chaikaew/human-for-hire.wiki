@@ -1,0 +1,48 @@
+## Requirements
+* [Create-App](https://github.com/kritsana-chaikaew/human-for-hire/wiki/Create-App)
+
+### Setup Heroku
+```shell
+(venv) $ heroku login
+(venv) $ heroku apps:create humanforhire --buildpack heroku/python
+
+
+edit Procfile
+**Linux**: (Procfile)
+```text
+web: gunicorn humanforhire.wsgi --log-file -
+```
+**Windows**: (Procfile.windows)
+```text
+web: python manage.py runserver 0.0.0.0:5000
+```
+
+### Config setting.py
+view git diff
+
+```shell
+(venv) $ mkdir -p humanforhire/static
+(venv) $ touch humanforhire/static/human.txt
+(venv) $ mkdir -p hello/static
+(venv) $ touch hello/static/dummy.js
+```
+
+### Test Locally
+**Linux**:
+```shell
+(venv) $ heroku local
+```
+**Windows**:
+```shell
+heroku local web -f Procfile.windows
+```
+
+### Deploy
+```shell
+(venv) $ git push heroku setup-heroku:master
+```
+
+### Test Remotely 
+```shell
+(venv) $ heroku open
+```
