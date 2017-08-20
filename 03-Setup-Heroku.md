@@ -49,7 +49,7 @@ view git diff
 ```shell
 heroku local web -f Procfile.windows
 ```
-check [127.0.0.1:5000](127.0.0.1:5000)
+check 127.0.0.1:5000
 
 ### Deploy
 ```shell
