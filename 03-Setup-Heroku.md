@@ -15,6 +15,11 @@ Download and run the Windows installer [32-bit](https://cli-assets.heroku.com/br
 (venv) $ heroku apps:create humanforhire --buildpack heroku/python
 ```
 
+### Add Git Remote (if not exist)
+```shell
+(venv) $ git remote add heroku https://git.heroku.com/humanforhire.git
+```
+
 ### Edit Procfile
 **Linux**: (Procfile)
 ```text
@@ -22,7 +27,7 @@ web: gunicorn humanforhire.wsgi --log-file -
 ```
 **Windows**: (Procfile.windows)
 ```text
-web: python3 manage.py runserver 0.0.0.0:5000
+web: python manage.py runserver 0.0.0.0:5000
 ```
 
 ### Config setting.py
