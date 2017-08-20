@@ -32,7 +32,7 @@ view git diff
 (venv) $ mkdir -p humanforhire/static
 (venv) $ touch humanforhire/static/human.txt
 (venv) $ mkdir -p hello/static
-(venv) $ touch hello/static/dummy.js
+(venv) $ touch hello/static/dummy.txt
 ```
 
 ### Test Locally
