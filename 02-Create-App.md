@@ -24,7 +24,7 @@ venv\Scripts\activate.bat
 
 ### Install Requirements Packages
 
-requirements.txt
+create requirements.txt
 ```text
 dj-database-url==0.4.2
 Django==1.11.4
@@ -99,6 +99,6 @@ edit hello/templates/hello.html
 
 ### Run Server
 ```shell
-(venv) $ python manage.py migrate
-(venv) $ python manage.py runserver
+(venv) $ python3 manage.py migrate
+(venv) $ python3 manage.py runserver
 ```
