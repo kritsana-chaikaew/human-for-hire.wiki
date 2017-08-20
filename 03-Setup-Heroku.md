@@ -14,7 +14,7 @@ web: gunicorn humanforhire.wsgi --log-file -
 ```
 **Windows**: (Procfile.windows)
 ```text
-web: python manage.py runserver 0.0.0.0:5000
+web: python3 manage.py runserver 0.0.0.0:5000
 ```
 
 ### Config setting.py
