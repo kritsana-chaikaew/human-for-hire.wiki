@@ -5,11 +5,14 @@
 4. Install django
 
 ### Install virtualenv
-```pip install virtualenvwrapper```
+```pip install virtualenv```
 ### Make environment
-```mkvirtualenv -p python3 venv```
+```virtualenv -p python3 venv```
 ### Activate
-```workon venv```
+**Linux**:
+```source venv/bin/activate```
+**Windows**:
+```venv\Script\activate```
 ### Deactivate
 ```deactivate```
 
