@@ -11,6 +11,7 @@
 ### Activate
 **Linux**:
 ```source venv/bin/activate```
+
 **Windows**:
 ```venv\Script\activate```
 ### Deactivate
