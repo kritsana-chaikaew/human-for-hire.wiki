@@ -2,14 +2,9 @@
 * [Setup-Environment](https://github.com/kritsana-chaikaew/human-for-hire/wiki/Setup-Environment)
 
 ### Activate Virtual Environment
-**Linux**:
-```shell
-$ source venv/bin/activate
-```
-**Windows**:
-```shell
-venv\Scripts\activate.bat
-```
+**Linux**:```shell $ source venv/bin/activate```
+
+**Windows**:```shell venv\Scripts\activate.bat```
 
 ### Clone Project
 ```shell
@@ -17,7 +12,7 @@ venv\Scripts\activate.bat
 (venv) $ cd human-for-hire/
 ```
 
-### Checkout New Branch
+### Checkout New Branch (if not exist)
 ```shell
 (venv) $ git checkout -b setup-heroku
 ```
