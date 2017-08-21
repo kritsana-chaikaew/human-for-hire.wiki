@@ -23,6 +23,7 @@ class Person(models.Model):
 ## Add Database View
 hello/views.py
 ```python
+...
 def db(request):
     person = Person()
     person_info = Person.objects.all()
@@ -43,6 +44,7 @@ hello/template/db.html
 ## Add Database Url
 hello/urls.py
 ```python
+...
 urlpatterns = [
     url(r'^$', views.hello),
     url(r'^db', views.db),
