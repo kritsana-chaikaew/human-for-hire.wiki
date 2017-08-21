@@ -67,3 +67,7 @@ heroku run python manage.py migrate
 
 The table will be created automatically in format \<app name\>_\<model name\>.
 In this case "hello_person" table will be created.
+
+## Connect Database From Local
+```shell
+```
