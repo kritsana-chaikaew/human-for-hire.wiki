@@ -70,7 +70,18 @@ In this case "hello_person" table will be created.
 
 ## Connect Database From Local
 We need to set DATABASE_URL variable
-```shell
-export DATABASE_URL=$(heroku config:get DATABASE_URL -a humanforhire)
-```
+
+**Linux**:
+``` export DATABASE_URL=$(heroku config:get DATABASE_URL -a humanforhire)```
+
+**Windows**:
+
+run
+
+C:\>heroku config:get DATABASE_URL -a humanforhire
+
+_long_text_output_
+
+C:\>SET DATABASE_URL=_long_text_output_
+
 Connected to remote database now.
