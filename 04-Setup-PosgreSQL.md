@@ -69,6 +69,8 @@ The table will be created automatically in format \<app name\>_\<model name\>.
 In this case "hello_person" table will be created.
 
 ## Connect Database From Local
+We need to set DATABASE_URL variable
 ```shell
 export DATABASE_URL=$(heroku config:get DATABASE_URL -a humanforhire)
 ```
+Connected to remote database now.
