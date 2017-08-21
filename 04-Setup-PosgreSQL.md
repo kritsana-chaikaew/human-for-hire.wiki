@@ -70,4 +70,5 @@ In this case "hello_person" table will be created.
 
 ## Connect Database From Local
 ```shell
+export DATABASE_URL=$(heroku config:get DATABASE_URL -a humanforhire)
 ```
