@@ -1,6 +1,6 @@
 ## Requirements
 * [Setup-Heroku](https://github.com/kritsana-chaikaew/human-for-hire/wiki/03-Setup-Heroku)
-* install posgresql
+* [install postgresql](https://devcenter.heroku.com/articles/heroku-postgresql#set-up-postgres-on-windows)
 
 ## Create Model
 hello/models.py
@@ -19,4 +19,49 @@ class Person(models.Model):
     def __str__(self):
         return u'%s %s %s' % (self.first_name, self.last_name, self.gender)
 ```
-...
+
+## Add Database View
+hello/views.py
+```python
+def db(request):
+    person = Person()
+    person_info = Person.objects.all()
+
+    return render(request, 'db.html', {'person_info': person_info})
+```
+## Create db.html
+hello/template/db.html
+```html
+<html>
+<ul>
+    {% for info in person_info %}
+        <li>{{info}}</li>
+    {% endfor %}
+</ul>
+</html>
+```
+## Add Database Url
+hello/urls.py
+```python
+urlpatterns = [
+    url(r'^$', views.hello),
+    url(r'^db', views.db),
+]
+```
+## Commit & Deploy
+```shell 
+(venv) $ git add .
+(venv) $ git commit -m "add Person model"
+(venv) $ git push heroku master
+```
+## Make Migration (for the first time)
+```shell
+(venv) $ heroku run python manage.py mkmigrations
+```
+## Create Table
+```shell
+heroku run python manage.py migrate
+```
+
+The table will be created automatically in format \<app name\>_\<model name\>.
+In this case "hello_person" table will be created.
