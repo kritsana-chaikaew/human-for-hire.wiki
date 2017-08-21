@@ -99,6 +99,6 @@ edit hello/templates/hello.html
 
 ### Run Server
 ```shell
-(venv) $ python3 manage.py migrate
-(venv) $ python3 manage.py runserver
+(venv) $ python manage.py migrate
+(venv) $ python manage.py runserver
 ```
