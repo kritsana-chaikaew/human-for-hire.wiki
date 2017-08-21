@@ -27,7 +27,7 @@ _additional:_ you can config ~/.bashrc to keep it working every time you open ne
 ```
 
 ### Install Requirements Packages
-create requirements.txt
+requirements.txt
 ```text
 dj-database-url==0.4.2
 Django==1.11.4
